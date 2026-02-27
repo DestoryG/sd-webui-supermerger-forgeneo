@@ -1,6 +1,7 @@
 # SuperMerger
 - Model merge extention for [AUTOMATIC1111's stable-diffusion-webui](https://github.com/AUTOMATIC1111/stable-diffusion-webui) 
 - Merge models can be loaded directly for generation without saving
+- This is sd-webui-supermerger for the latest version of [Forge Neo](https://github.com/Haoming02/sd-webui-forge-classic/tree/neo), adapted for the latest Python 3.13 fixes, using Vibe coding.
 
 [<img src="https://img.shields.io/badge/lang-Egnlish-red.svg?style=plastic" height="25" />](#overview)
 [<img src="https://img.shields.io/badge/言語-日本語-green.svg?style=plastic" height="25" />](README_ja.md)
@@ -370,3 +371,4 @@ You can obtain a list of the Elements contained in the model, the assignment of 
 ## Acknowledgements
 
 This script uses several scripts by [kohya](https://github.com/kohya-ss) and [bbc-mc](https://github.com/bbc-mc). I would also like to thank everyone who contributed to the development of the extensions.
+
